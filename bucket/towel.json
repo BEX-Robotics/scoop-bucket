@@ -1,12 +1,12 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "description": "Fast, native git client (Qt 6 + libgit2, no Electron)",
     "homepage": "https://github.com/BEX-Robotics/towel",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BEX-Robotics/towel/releases/download/v0.3.2/Towel-0.3.2-windows-x64.zip",
-            "hash": "91a91434024589d9ff2375c0c554fe00e3dda7a7fb6308b9d05075d59dd451c3"
+            "url": "https://github.com/BEX-Robotics/towel/releases/download/v0.3.3/Towel-0.3.3-windows-x64.zip",
+            "hash": "2a38fd78e4aa2b7cbb8d3d4ef02cc07990f71872f7be5180cffc4d32e3da22ef"
         }
     },
     "extract_dir": "Towel",
